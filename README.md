@@ -1,3 +1,46 @@
 # User Experience Planner
 
-Initial project README.
+User Experience Planner is a web-based planning tool that helps teams and
+individual builders design intentional user experiences using the five-layer
+framework from The Elements of User Experience (2nd edition) by Jesse James
+Garrett.
+
+## Project Overview
+
+The project is focused on giving people a simple, structured way to move from
+UX intent to execution across the five planes:
+- Strategy
+- Scope
+- Structure
+- Skeleton
+- Surface
+
+This repository currently documents the product direction and roadmap. Feature
+descriptions below are in progress and represent planned capabilities.
+
+## Who This Is For
+
+User Experience Planner is intended for anyone who wants a practical framework
+to plan and track UX work, including:
+- Product designers
+- Developers
+- Founders
+- Students and independent makers
+
+## Architecture Direction
+
+The planned implementation is a web application with:
+- Laravel backend API
+- React frontend
+
+## Roadmap (In Progress)
+
+Planned core capabilities include:
+- Full CRUD for projects and each UX plane
+- Per-plane support for notes, links, to-dos, and images
+- Project export to PDF summary including all five planes
+
+## Status
+
+This project is currently in roadmap and planning stages. The README will
+continue to evolve as implementation progresses.
