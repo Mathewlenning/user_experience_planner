@@ -9,6 +9,13 @@
 - Primary implementation format: a web application with a Laravel backend API
 	and a React frontend.
 
+## Core MVP Actions
+- Full CRUD for projects and each of the five UX planes: Strategy, Scope,
+	Structure, Skeleton, and Surface.
+- Add notes, links, to-dos, and images to each UX plane.
+- Download a project as a PDF summary that includes details from all five
+	planes.
+
 ## Relevant Documents
 - README.md: Target document to explain what the application is and how it is used.
 - design-docs/rpie.md: Process rules and phase requirements for this cycle.
