@@ -5,18 +5,22 @@ individual builders design intentional user experiences using the five-layer
 framework from The Elements of User Experience (2nd edition) by Jesse James
 Garrett.
 
-## Project Overview
+This repository currently communicates project direction and roadmap. The
+capabilities described below are planned and in progress.
 
-The project is focused on giving people a simple, structured way to move from
-UX intent to execution across the five planes:
+## Framework Foundation
+
+The product is structured around five planes of UX design:
 - Strategy
 - Scope
 - Structure
 - Skeleton
 - Surface
 
-This repository currently documents the product direction and roadmap. Feature
-descriptions below are in progress and represent planned capabilities.
+## Project Overview
+
+The project is focused on giving people a simple, structured way to move from
+UX intent to execution using a repeatable planning process.
 
 ## Who This Is For
 
@@ -42,5 +46,5 @@ Planned core capabilities include:
 
 ## Status
 
-This project is currently in roadmap and planning stages. The README will
+This project is in roadmap and planning stages. The README will
 continue to evolve as implementation progresses.
