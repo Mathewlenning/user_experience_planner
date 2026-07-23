@@ -4,6 +4,8 @@
 - The application helps users design the user experience for their application.
 - The approach is based on the five-layer framework from
 	"The Elements of User Experience" (2nd edition) by Jesse James Garrett.
+- The project is intended for anyone who wants a simple, structured way to
+	plan and track the UX process through the five layers.
 
 ## Relevant Documents
 - README.md: Target document to explain what the application is and how it is used.
