@@ -19,6 +19,8 @@
 ## README Positioning
 - Describe scope as roadmap/in-progress rather than currently delivered
 	functionality.
+- Keep this README cycle high-level: focus on a clear project description and
+	roadmap, without deep per-plane detail in this round.
 
 ## Relevant Documents
 - README.md: Target document to explain what the application is and how it is used.
