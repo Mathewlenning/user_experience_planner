@@ -16,6 +16,10 @@
 - Download a project as a PDF summary that includes details from all five
 	planes.
 
+## README Positioning
+- Describe scope as roadmap/in-progress rather than currently delivered
+	functionality.
+
 ## Relevant Documents
 - README.md: Target document to explain what the application is and how it is used.
 - design-docs/rpie.md: Process rules and phase requirements for this cycle.
