@@ -33,3 +33,9 @@ Initialize a new Laravel application in src as the backend foundation for this r
 	- PHP 8.1.11
 	- Composer 2.2.7
 	- Docker 29.1.3
+- Compatibility check against latest Laravel (13.x) indicates:
+	- Latest Laravel requires PHP ^8.3.
+	- Current local PHP 8.1.11 is not compatible and must be upgraded.
+	- Local Composer metadata queries currently fail with TLS certificate error
+		(curl error 60), which must be resolved before scaffold.
+	- Docker version is sufficient for containerized Laravel runtime builds.
