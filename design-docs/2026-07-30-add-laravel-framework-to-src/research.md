@@ -30,12 +30,18 @@ Initialize a new Laravel application in src as the backend foundation for this r
 ## Implementation Phase Notes
 - Implementation Plan 1 complete: prerequisite tools are available.
 - Verified versions:
-	- PHP 8.1.11
+	- PHP 8.5.8
 	- Composer 2.2.7
 	- Docker 29.1.3
 - Compatibility check against latest Laravel (13.x) indicates:
 	- Latest Laravel requires PHP ^8.3.
-	- Current local PHP 8.1.11 is not compatible and must be upgraded.
-	- Local Composer metadata queries currently fail with TLS certificate error
-		(curl error 60), which must be resolved before scaffold.
+	- Local PHP is now compatible (8.5.8).
+	- Local Composer metadata queries now succeed after TLS trust remediation.
 	- Docker version is sufficient for containerized Laravel runtime builds.
+- TLS remediation detail:
+	- This environment uses AVG HTTPS scanning; the local AVG root certificate was
+	  added to the Composer CA bundle used by PHP 8.5.
+- Composer update note:
+	- Composer self-update to latest stable is currently blocked by write permission
+	  on C:\ProgramData\ComposerSetup\bin\composer.phar, but Composer 2.2.7 is
+	  currently functional for package operations.
