@@ -12,7 +12,9 @@ Initialize a new Laravel application in src as the backend foundation for this r
 - The repository currently has no src directory.
 - Work should create Laravel within src while preserving existing planning documents.
 
+## Decisions So Far
+- Laravel version: Use the latest stable release available at implementation time.
+
 ## Open Questions
-1. Which Laravel major version should be used (for example, latest stable 12.x)?
-2. Should we initialize only the backend now, or also scaffold API auth and a starter health endpoint?
-3. Do you want Docker files included in this implementation scope?
+1. Should we initialize only the backend now, or also scaffold API auth and a starter health endpoint?
+2. Do you want Docker files included in this implementation scope?
