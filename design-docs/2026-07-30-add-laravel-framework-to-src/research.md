@@ -43,5 +43,5 @@ Initialize a new Laravel application in src as the backend foundation for this r
 	  added to the Composer CA bundle used by PHP 8.5.
 - Composer update note:
 	- Composer self-update to latest stable is currently blocked by write permission
-	  on C:\ProgramData\ComposerSetup\bin\composer.phar, but Composer 2.2.7 is
+	  on \ProgramData\ComposerSetup\bin\composer.phar, but Composer 2.2.7 is
 	  currently functional for package operations.
