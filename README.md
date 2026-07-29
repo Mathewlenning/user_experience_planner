@@ -33,9 +33,27 @@ to plan and track UX work, including:
 
 ## Architecture Direction
 
-The planned implementation is a web application with:
+The implementation is a web application with:
 - Laravel backend API
 - React frontend
+
+## Backend Baseline (Implemented)
+
+The backend scaffold now exists in src as a Laravel 13 application with:
+- API health endpoint: GET /api/health returning {"status":"ok"}
+- Container runtime support via src/Dockerfile
+- Root-level Docker Compose workflow via docker-compose.yml
+
+## Backend Quick Start
+
+Run from repository root:
+1. docker compose up -d --build
+2. Open http://127.0.0.1:8080/api/health
+3. docker compose down
+
+Local Laravel validation from src:
+1. php artisan about
+2. php artisan test --filter HealthEndpointTest
 
 ## Roadmap (In Progress)
 
@@ -46,5 +64,5 @@ Planned core capabilities include:
 
 ## Status
 
-This project is in roadmap and planning stages. The README will
-continue to evolve as implementation progresses.
+Core backend foundation is implemented and validated. Frontend and broader
+product capabilities remain in progress.
