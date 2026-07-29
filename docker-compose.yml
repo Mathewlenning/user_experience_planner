@@ -1,0 +1,10 @@
+services:
+  app:
+    container_name: uxp-laravel-app
+    build:
+      context: ./src
+      dockerfile: Dockerfile
+    image: uxp-laravel:local
+    ports:
+      - "8080:80"
+    restart: unless-stopped
