@@ -10,7 +10,7 @@ scaffolding and container build steps can run successfully.
 - Last updated: 2026-07-30
 
 ## Execution Notes
-- PHP: 8.1.11 (cli)
+- PHP: 8.5.8 (cli)
 - Composer: 2.2.7
 - Docker: 29.1.3
 - Result: All required prerequisite commands executed successfully.
@@ -18,16 +18,25 @@ scaffolding and container build steps can run successfully.
 ## Compatibility Assessment (Latest Laravel)
 - Source: Laravel 13 release notes and Packagist metadata for laravel/laravel.
 - Latest stable laravel/laravel requires php ^8.3.
-- Current local PHP is 8.1.11, which is not compatible with latest Laravel.
-- Current Composer command runs, but package metadata lookups fail locally due to
-  TLS certificate trust issues (curl error 60), which must be fixed for reliable
-  dependency resolution.
+- Local PHP is now 8.5.8, which is compatible with latest Laravel requirements.
+- Composer package metadata lookup now succeeds after local TLS trust remediation.
 - Docker 29.1.3 is compatible with containerizing Laravel using modern PHP base
   images (for example php:8.3-fpm or newer).
 
+## Remediation Details
+- Installed PHP 8.5 via winget and updated PATH precedence to use the new binary.
+- Created PHP 8.5 php.ini, enabled required extensions (openssl, curl, mbstring,
+  sqlite), and configured curl.cainfo and openssl.cafile.
+- Added local AVG TLS inspection root certificate to the CA bundle used by
+  Composer so Packagist HTTPS requests validate in this environment.
+- Verified composer show laravel/laravel --all works and confirms latest requires
+  php ^8.3.
+- Composer self-update to current stable is blocked by write permission on
+  C:\ProgramData\ComposerSetup\bin\composer.phar. Current composer 2.2.7 is
+  still functional for package operations in this environment.
+
 ## Plan 1 Follow-up Gate
-- Before Plan 2 (scaffold), upgrade local PHP to >= 8.3 and resolve Composer TLS
-  certificate trust so create-project can access Packagist successfully.
+- Gate satisfied. Proceeding to Plan 2 is unblocked.
 
 ## Acceptance Criteria
 - PHP command is available in the terminal.
