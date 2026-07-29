@@ -16,6 +16,7 @@ Initialize a new Laravel application in src as the backend foundation for this r
 - Laravel version: Use the latest stable release available at implementation time.
 - Scope detail: Include a starter health endpoint.
 - Scope detail: Do not include API authentication scaffolding in this cycle.
+- Scope detail: Include Docker support (at minimum a Dockerfile) in this cycle.
 
 ## Open Questions
-1. Do you want Docker files included in this implementation scope?
+- None at this time.
