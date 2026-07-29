@@ -32,7 +32,7 @@ scaffolding and container build steps can run successfully.
 - Verified composer show laravel/laravel --all works and confirms latest requires
   php ^8.3.
 - Composer self-update to current stable is blocked by write permission on
-  C:\ProgramData\ComposerSetup\bin\composer.phar. Current composer 2.2.7 is
+  \ProgramData\ComposerSetup\bin\composer.phar. Current composer 2.2.7 is
   still functional for package operations in this environment.
 
 ## Plan 1 Follow-up Gate
