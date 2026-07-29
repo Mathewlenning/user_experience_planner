@@ -7,6 +7,8 @@ Initialize a new Laravel application in src as the backend foundation for this r
 - README.md: States architecture direction includes a Laravel backend API and React frontend.
 - design-docs/rpie.md: Defines required RPIE workflow and phase constraints for this cycle.
 - design-docs/2026-07-30-add-laravel-framework-to-src/research.md: This research log for cycle context and decisions.
+- design-docs/2026-07-30-add-laravel-framework-to-src/prd.md: Plan-phase requirements and
+	implementation outline for Laravel scaffold, health endpoint, and Dockerfile.
 
 ## Initial Observations
 - The repository currently has no src directory.
@@ -20,3 +22,7 @@ Initialize a new Laravel application in src as the backend foundation for this r
 
 ## Open Questions
 - None at this time.
+
+## Plan Phase Notes
+- PRD scope is constrained to Laravel scaffold in src, one health endpoint,
+  and Dockerfile support, with no auth scaffolding.
