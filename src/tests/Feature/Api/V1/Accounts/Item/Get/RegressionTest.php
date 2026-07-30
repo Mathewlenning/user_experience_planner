@@ -1,0 +1,13 @@
+<?php
+
+namespace Tests\Feature\Api\V1\Accounts\Item\Get;
+
+use Tests\TestCase;
+
+class RegressionTest extends TestCase
+{
+    public function test_placeholder(): void
+    {
+        $this->markTestIncomplete('Pending implementation.');
+    }
+}
