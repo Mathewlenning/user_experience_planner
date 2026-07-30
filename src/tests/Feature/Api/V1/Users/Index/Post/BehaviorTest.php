@@ -6,4 +6,8 @@ use Tests\TestCase;
 
 class BehaviorTest extends TestCase
 {
+    public function test_placeholder(): void
+    {
+        $this->markTestIncomplete('Pending implementation.');
+    }
 }
