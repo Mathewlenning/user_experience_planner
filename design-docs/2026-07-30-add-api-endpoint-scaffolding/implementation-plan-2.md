@@ -7,16 +7,18 @@ Create the `Index` (collection route) Feature test tree for all 8 resources, cov
 methods; all other files are empty PHPUnit test class skeletons.
 
 ## Progress Tracking
-- [ ] For each of the 8 resources (Users, Accounts, Strategies, Scopes, Structures,
-      Skeletons, Surfaces, Notes), create:
-  - [ ] `tests/Feature/Api/V1/{Resource}/Index/Get/BehaviorTest.php` (real test cases)
-  - [ ] `tests/Feature/Api/V1/{Resource}/Index/Get/ValidationTest.php` (skeleton)
-  - [ ] `tests/Feature/Api/V1/{Resource}/Index/Get/SecurityTest.php` (skeleton)
-  - [ ] `tests/Feature/Api/V1/{Resource}/Index/Get/RegressionTest.php` (skeleton)
-  - [ ] `tests/Feature/Api/V1/{Resource}/Index/Post/BehaviorTest.php` (skeleton)
-  - [ ] `tests/Feature/Api/V1/{Resource}/Index/Post/ValidationTest.php` (skeleton)
-  - [ ] `tests/Feature/Api/V1/{Resource}/Index/Post/SecurityTest.php` (skeleton)
-  - [ ] `tests/Feature/Api/V1/{Resource}/Index/Post/RegressionTest.php` (skeleton)
+- [x] For each of the 8 resources (Users, Accounts, Strategies, Scopes, Structures,
+      Skeletons, Surfaces, Notes), created:
+  - [x] `tests/Feature/Api/V1/{Resource}/Index/Get/BehaviorTest.php` (real test cases)
+  - [x] `tests/Feature/Api/V1/{Resource}/Index/Get/ValidationTest.php` (skeleton)
+  - [x] `tests/Feature/Api/V1/{Resource}/Index/Get/SecurityTest.php` (skeleton)
+  - [x] `tests/Feature/Api/V1/{Resource}/Index/Get/RegressionTest.php` (skeleton)
+  - [x] `tests/Feature/Api/V1/{Resource}/Index/Post/BehaviorTest.php` (skeleton)
+  - [x] `tests/Feature/Api/V1/{Resource}/Index/Post/ValidationTest.php` (skeleton)
+  - [x] `tests/Feature/Api/V1/{Resource}/Index/Post/SecurityTest.php` (skeleton)
+  - [x] `tests/Feature/Api/V1/{Resource}/Index/Post/RegressionTest.php` (skeleton)
+- Status: Complete
+
 
 ## Acceptance Criteria
 - Every file's namespace matches its path exactly, e.g.
@@ -32,3 +34,13 @@ methods; all other files are empty PHPUnit test class skeletons.
 - Run `php artisan test --filter=Index` inside the Docker container; all `BehaviorTest`
   cases must pass and skeleton files must not error.
 - Full `php artisan test` suite must continue to pass with zero failures.
+
+## Execution Notes
+- Skeleton test classes required a single placeholder test method
+  (`$this->markTestIncomplete('Pending implementation.')`) instead of being fully empty,
+  because PHPUnit reports "No tests found in class" warnings (and a non-zero exit code) for
+  classes with zero test methods. This keeps `php artisan test` exiting cleanly (0) while
+  still clearly marking the file as not-yet-implemented.
+- Committed one commit per resource (8 commits total) for this step, per user direction.
+- Verified via `docker exec uxp-laravel-app php artisan test`: 19 passed (20 assertions),
+  56 incomplete (skeleton placeholders), 0 failures, exit code 0.
