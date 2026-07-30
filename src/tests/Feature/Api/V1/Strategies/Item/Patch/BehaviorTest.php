@@ -1,0 +1,13 @@
+<?php
+
+namespace Tests\Feature\Api\V1\Strategies\Item\Patch;
+
+use Tests\TestCase;
+
+class BehaviorTest extends TestCase
+{
+    public function test_placeholder(): void
+    {
+        $this->markTestIncomplete('Pending implementation.');
+    }
+}
